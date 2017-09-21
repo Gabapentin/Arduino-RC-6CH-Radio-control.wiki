@@ -16,9 +16,8 @@ The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLE
 through U8g2 library https://github.com/olikraus/u8glib   
 - Have been used all possible pins of ATmega328 (Arduino UNO, Nano, Pro Mini)    
 - Every text strings has been stored in flash memory to mantain a lot of free RAM memory    
-- Recommended Arduino IDE 1.8.2 or above (Seems to be optimized and stable compiler)    
-less Flash and RAM used
-- Arduino AVR Boards 1.6.18
+- Recommended Arduino IDE 1.8.2 or above (Seems to be optimized and stable compiler    
+less Flash and RAM used) and tested with Arduino AVR Boards 1.6.18
   
 
 | FS-CT6B |    | HK-T6A |
