@@ -4,15 +4,20 @@ This project has been released for upgrading hardware/software
 of cheap **FS-CT6B HK-T6A** RC transmitters    
 or if you want upgrade any other old 6CH RC transmitter.    
 Sincerely I'm not true Arduino or C code developer   
-I'm just a geek who wants to learn  
+but only a geek who wants to learn!    
+Are welcome anyone want to optimize the code.   
    
 The Arduino code is derived from another good project discussed in this RCGroups thread
 https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-computer-update
 
-
+***
+The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLED LCD through U8g2 library    
+Have been used all possible pins of ATmega328 (Arduino UNO, Nano, Pro Mini)    
+Every text strings has been stored in flash memory to mantain a lot of free RAM memory
   
 
 | FS-CT6B |    | HK-T6A |
 | ------- | -- | ------ |
 | ![alt text](https://github.com/Gabapentin/Arduino-RC-6CH-Radio-control/blob/master/Docs/Images/FS_CT6B_160.png)  |        | ![alt text](https://github.com/Gabapentin/Arduino-RC-6CH-Radio-control/blob/master/Docs/Images/HK_T6A_160.png)  |
      
+
