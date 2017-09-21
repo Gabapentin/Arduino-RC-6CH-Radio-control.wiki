@@ -8,7 +8,8 @@ Are welcome anyone want to optimize the code.
 The Arduino code is derived from another good project discussed in this RCGroups thread
 https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-computer-update    
 
-If you want discuss with me I have already open thread on RCGroups 
+If you want discuss with me I have already open thread on RCGroups    
+https://www.rcgroups.com/forums/showthread.php?2959179-Arduino-radio-for-HK-T6A-or-Flysky-FS-CT6B-(ArduTX-rebirth) 
 
 ***
 The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLED LCD     
