@@ -18,11 +18,3 @@ The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLE
 less Flash and RAM used and tested with Arduino AVR Boards 1.6.18
 - Have been used all possible pins of ATmega328 (Arduino UNO, Nano, Pro Mini)    
 - Every text strings has been stored in flash memory to mantain a lot of free RAM memory    
-
-  
-
-| FS-CT6B |    | HK-T6A |
-| ------- | -- | ------ |
-| ![alt text](https://github.com/Gabapentin/Arduino-RC-6CH-Radio-control/blob/master/Docs/Images/FS_CT6B_160.png)  |        | ![alt text](https://github.com/Gabapentin/Arduino-RC-6CH-Radio-control/blob/master/Docs/Images/HK_T6A_160.png)  |
-     
-
