@@ -6,7 +6,9 @@ Sincerely I'm not true Arduino or C code developer but only a geek who wants to 
 Are welcome anyone want to optimize the code.   
    
 The Arduino code is derived from another good project discussed in this RCGroups thread
-https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-computer-update
+https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-computer-update    
+
+If you want discuss with me I have already open thread on RCGroups 
 
 ***
 The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLED LCD     
