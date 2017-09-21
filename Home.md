@@ -1,4 +1,4 @@
-# **Welcome to the Arduino-RC-6CH-Radio-control wiki!**
+# **Arduino-RC-6CH-Radio-control wiki!**
 
 ***
 
