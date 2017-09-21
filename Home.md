@@ -12,7 +12,7 @@ https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-
 https://www.rcgroups.com/forums/showthread.php?2959179-Arduino-radio-for-HK-T6A-or-Flysky-FS-CT6B-(ArduTX-rebirth) 
 
 ***
-The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLED LCD     
+The code has been modified to work with **SH1106 SPI 1.3"** or **SSD1306 SPI 0.96"** OLED LCD     
 **through U8g2 library [UG2 Github link](https://github.com/olikraus/U8g2_Arduino)**   
 - Recommended **[Arduino IDE 1.8.2](https://www.arduino.cc/en/main/software)** or above seems to be optimized and stable compiler    
 less Flash and RAM used and tested with Arduino AVR Boards 1.6.18
