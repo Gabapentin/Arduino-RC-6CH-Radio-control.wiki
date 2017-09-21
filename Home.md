@@ -1,8 +1,10 @@
 # **Arduino-RC-6CH-Radio-control wiki!**
 
-This project has been released for upgrading hardware/software a cheap **FS-CT6B HK-T6A** RC transmitters. 
+This project has been released for upgrading hardware/software     
+cheap **FS-CT6B HK-T6A** RC transmitters. 
    
-The Arduino code is derived from another good project discussed in this RCGroups thread  
+The Arduino code is derived from another good project discussed in this RCGroups thread
+  
 
 | FS-CT6B |    | HK-T6A |
 | ------- | -- | ------ |
