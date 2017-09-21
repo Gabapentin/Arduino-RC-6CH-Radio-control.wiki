@@ -13,7 +13,7 @@ https://www.rcgroups.com/forums/showthread.php?2959179-Arduino-radio-for-HK-T6A-
 
 ***
 The code has been modified to work with SH1106 SPI 1.3" or SSD1306 SPI 0.96" OLED LCD     
-through U8g2 library https://github.com/olikraus/U8g2_Arduino   
+**through U8g2 library [UG2 Github link](https://github.com/olikraus/U8g2_Arduino)**   
 - Recommended Arduino IDE 1.8.2 or above seems to be optimized and stable compiler    
 less Flash and RAM used and tested with Arduino AVR Boards 1.6.18
 - Have been used all possible pins of ATmega328 (Arduino UNO, Nano, Pro Mini)    
