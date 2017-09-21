@@ -2,8 +2,7 @@
 
 This project has been released for upgrading hardware/software     
 of cheap **FS-CT6B HK-T6A** RC transmitters or if you want upgrade any other 6CH RC transmitter.    
-Sincerely I'm not true Arduino or C code developer   
-but only a geek who wants to learn!    
+Sincerely I'm not true Arduino or C code developer but only a geek who wants to learn!    
 Are welcome anyone want to optimize the code.   
    
 The Arduino code is derived from another good project discussed in this RCGroups thread
