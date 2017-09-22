@@ -1,1 +1,1 @@
- ### [Next step see the recommendation to evaluate and test project](https://github.com/Gabapentin/Arduino-RC-6CH-Radio-control/wiki/2.-Recommendation)
+ 
