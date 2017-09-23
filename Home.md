@@ -1,4 +1,4 @@
-# **Arduino-RC-6CH-Radio-control wiki!**
+# **Arduino RC 6CH Radio control wiki!**
 
 This project has been released for upgrading hardware/software     
 of cheap **FS-CT6B HK-T6A** RC transmitters or if you want upgrade any other 6CH RC transmitter.    
