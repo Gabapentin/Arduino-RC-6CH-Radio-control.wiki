@@ -1,4 +1,4 @@
-# **1) First Startup procedures**    
+# **1) ERASING ALL DATA EEPROM**    
 ### **Before you proceeding to upload main sketch**    
 ### **You need to erase all data on Arduino Eeprom**
 ### **[Use this sketch](https://github.com/Gabapentin/Arduino-RC-6CH-Radio-control/blob/master/Extras/eeprom_clear.ino) and upload to Arduino**    
