@@ -7,7 +7,7 @@ Sincerely... I'm not true Arduino or C code developer but only a geek who wants 
 **Are welcome anyone want optimize this code.**   
    
 **The Arduino code is derived from another good project in this RCGroups thread**    
-**[ArduTX project link](https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-computer-update)**    
+**[ArduTX original project link](https://www.rcgroups.com/forums/showthread.php?1817699-Hobbyking-6ch-tx-arduino-computer-update)**    
 
 **If you want discuss this project I have already open thread on RCGroups**    
 **[Arduino RC6 CH link](https://www.rcgroups.com/forums/showthread.php?2959179-Arduino-radio-for-HK-T6A-or-Flysky-FS-CT6B-(ArduTX-rebirth))** 
